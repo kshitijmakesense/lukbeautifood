@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FlowDefinition xmlns="http://soap.sforce.com/2006/04/metadata">
+    <activeVersionNumber>5</activeVersionNumber>
+    <description>Prevents users from editing Sample Order records after External ID is populated.</description>
+    <masterLabel>SO- Lock Sample Order When External ID is Filled</masterLabel>
+</FlowDefinition>

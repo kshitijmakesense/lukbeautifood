@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Consumer</fullName>
+        <default>false</default>
+        <label>Consumer</label>
+    </customValue>
+    <customValue>
+        <fullName>Int Stockists EU</fullName>
+        <default>false</default>
+        <label>Int Stockists EU</label>
+    </customValue>
+    <customValue>
+        <fullName>Aust. Stockists AUD</fullName>
+        <default>false</default>
+        <label>Aust. Stockists AUD</label>
+    </customValue>
+    <customValue>
+        <fullName>Int Stockists CAD</fullName>
+        <default>false</default>
+        <label>Int Stockists CAD</label>
+    </customValue>
+    <customValue>
+        <fullName>Int Stockist NZD</fullName>
+        <default>false</default>
+        <label>Int Stockist NZD</label>
+    </customValue>
+    <customValue>
+        <fullName>USA Stockists USD</fullName>
+        <default>false</default>
+        <label>USA Stockists USD</label>
+    </customValue>
+    <customValue>
+        <fullName>Int Distributor USD</fullName>
+        <default>false</default>
+        <label>Int Distributor USD</label>
+    </customValue>
+    <customValue>
+        <fullName>INT Stockists USD</fullName>
+        <default>false</default>
+        <label>INT Stockists USD</label>
+    </customValue>
+    <customValue>
+        <fullName>Int Distributor AUD</fullName>
+        <default>false</default>
+        <label>Int Distributor AUD</label>
+    </customValue>
+    <customValue>
+        <fullName>INT Stockist AUD</fullName>
+        <default>false</default>
+        <label>INT Stockist AUD</label>
+    </customValue>
+    <customValue>
+        <fullName>NZ Stockist (AUD)</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>NZ Stockist (AUD)</label>
+    </customValue>
+    <customValue>
+        <fullName>Int Distributor (AUD)</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Int Distributor (AUD)</label>
+    </customValue>
+    <customValue>
+        <fullName>Int Stockists (USD)</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Int Stockists (USD)</label>
+    </customValue>
+    <customValue>
+        <fullName>Int Distributor (USD)</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Int Distributor (USD)</label>
+    </customValue>
+    <customValue>
+        <fullName>Blank</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Blank</label>
+    </customValue>
+    <customValue>
+        <fullName>NZ Stockist (NZD)</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>NZ Stockist (NZD)</label>
+    </customValue>
+    <customValue>
+        <fullName>Int Stockists (CAD)</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Int Stockists (CAD)</label>
+    </customValue>
+    <customValue>
+        <fullName>Aust. Stockists (AUD)</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Aust. Stockists (AUD)</label>
+    </customValue>
+    <customValue>
+        <fullName>Int Stockists (EU)</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Int Stockists (EU)</label>
+    </customValue>
+    <masterLabel>Sell Price Tier</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

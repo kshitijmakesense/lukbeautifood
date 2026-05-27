@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FlowDefinition xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Calculates the number of days with the help of Last_Status_Change_Date__c,  since lead creation and updates status_change_days__c only when the lead status meets the required criteria. The field remains blank if the criteria are not fulfilled.</description>
+    <masterLabel>Lead – Brand Intro Follow-Up After 7 Days</masterLabel>
+</FlowDefinition>

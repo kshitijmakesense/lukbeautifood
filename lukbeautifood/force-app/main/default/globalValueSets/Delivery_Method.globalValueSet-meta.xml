@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>DHL</fullName>
+        <default>false</default>
+        <label>DHL</label>
+    </customValue>
+    <customValue>
+        <fullName>Free Shipping</fullName>
+        <default>false</default>
+        <label>Free Shipping</label>
+    </customValue>
+    <customValue>
+        <fullName>Standard Shipping (Tracked)</fullName>
+        <default>false</default>
+        <label>Standard Shipping (Tracked)</label>
+    </customValue>
+    <customValue>
+        <fullName>Standard International</fullName>
+        <default>false</default>
+        <label>Standard International</label>
+    </customValue>
+    <customValue>
+        <fullName>Other</fullName>
+        <default>false</default>
+        <label>Other</label>
+    </customValue>
+    <customValue>
+        <fullName>Express Post (with Tracking)</fullName>
+        <default>false</default>
+        <label>Express Post (with Tracking)</label>
+    </customValue>
+    <customValue>
+        <fullName>USPS Ground Advantage (2-7 days)</fullName>
+        <default>false</default>
+        <label>USPS Ground Advantage (2-7 days)</label>
+    </customValue>
+    <customValue>
+        <fullName>USPS Priority Mail (2 days)</fullName>
+        <default>false</default>
+        <label>USPS Priority Mail (2 days)</label>
+    </customValue>
+    <customValue>
+        <fullName>Free over $75 Standard Shipping (Tracked)</fullName>
+        <default>false</default>
+        <label>Free over $75 Standard Shipping (Tracked)</label>
+    </customValue>
+    <customValue>
+        <fullName>Free Express Post (with Tracking)</fullName>
+        <default>false</default>
+        <label>Free Express Post (with Tracking)</label>
+    </customValue>
+    <customValue>
+        <fullName>TNT</fullName>
+        <default>false</default>
+        <label>TNT</label>
+    </customValue>
+    <masterLabel>Delivery Method</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

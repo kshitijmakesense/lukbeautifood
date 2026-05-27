@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>A+</fullName>
+        <default>false</default>
+        <label>A+</label>
+    </customValue>
+    <customValue>
+        <fullName>A+ Faire (0%)</fullName>
+        <default>false</default>
+        <label>A+ Faire (0%)</label>
+    </customValue>
+    <customValue>
+        <fullName>A+ Faire (15%)</fullName>
+        <default>false</default>
+        <label>A+ Faire (15%)</label>
+    </customValue>
+    <customValue>
+        <fullName>AUS Key Account</fullName>
+        <default>false</default>
+        <label>AUS Key Account</label>
+    </customValue>
+    <customValue>
+        <fullName>AUS KP</fullName>
+        <default>false</default>
+        <label>AUS KP</label>
+    </customValue>
+    <customValue>
+        <fullName>Faire - INT</fullName>
+        <default>false</default>
+        <label>Faire - INT</label>
+    </customValue>
+    <customValue>
+        <fullName>Faire - USA</fullName>
+        <default>false</default>
+        <label>Faire - USA</label>
+    </customValue>
+    <customValue>
+        <fullName>Int. Distributors</fullName>
+        <default>false</default>
+        <label>Int. Distributors</label>
+    </customValue>
+    <customValue>
+        <fullName>Int. Stockists - Excl USA</fullName>
+        <default>false</default>
+        <label>Int. Stockists - Excl USA</label>
+    </customValue>
+    <customValue>
+        <fullName>Replacement</fullName>
+        <default>false</default>
+        <label>Replacement</label>
+    </customValue>
+    <customValue>
+        <fullName>Samples - Brand</fullName>
+        <default>false</default>
+        <label>Samples - Brand</label>
+    </customValue>
+    <customValue>
+        <fullName>Samples - Wholesale</fullName>
+        <default>false</default>
+        <label>Samples - Wholesale</label>
+    </customValue>
+    <customValue>
+        <fullName>Shopify</fullName>
+        <default>false</default>
+        <label>Shopify</label>
+    </customValue>
+    <customValue>
+        <fullName>USA - ROI/BU</fullName>
+        <default>false</default>
+        <label>USA - ROI/BU</label>
+    </customValue>
+    <customValue>
+        <fullName>USA - Rosario</fullName>
+        <default>false</default>
+        <label>USA - Rosario</label>
+    </customValue>
+    <customValue>
+        <fullName>USA - Stockists Direct</fullName>
+        <default>false</default>
+        <label>USA - Stockists Direct</label>
+    </customValue>
+    <customValue>
+        <fullName>AUS KP (Key)</fullName>
+        <default>false</default>
+        <label>AUS KP (Key)</label>
+    </customValue>
+    <masterLabel>Sales Group</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

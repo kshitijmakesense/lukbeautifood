@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FlowDefinition xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Fetches the status_change_days__c  value and checks if the required conditions are met. When criteria are satisfied, the flow triggers task creation and sends an email notification as part of the follow-up automation.
+
+Creates a Task (and sends an email reminder to the Lead) if the Lead remains in “Brand Intro” status for 7 days after creation,
+
+Creates a Task (and sends an email reminder to the Lead.) if the Lead remains &quot;interest shown&quot; for 10 days after creation, 
+
+Awaiting sales decision for 60 Days after creation of lead.</description>
+    <masterLabel>Update status value on date</masterLabel>
+</FlowDefinition>

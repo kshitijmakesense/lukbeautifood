@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>On Delivery</fullName>
+        <default>false</default>
+        <label>On Delivery</label>
+    </customValue>
+    <customValue>
+        <fullName>Prepaid</fullName>
+        <default>false</default>
+        <label>Prepaid</label>
+    </customValue>
+    <customValue>
+        <fullName>Same Day</fullName>
+        <default>false</default>
+        <label>Same Day</label>
+    </customValue>
+    <customValue>
+        <fullName>7 days</fullName>
+        <default>false</default>
+        <label>7 days</label>
+    </customValue>
+    <customValue>
+        <fullName>14 days</fullName>
+        <default>false</default>
+        <label>14 days</label>
+    </customValue>
+    <customValue>
+        <fullName>30 days</fullName>
+        <default>false</default>
+        <label>30 days</label>
+    </customValue>
+    <customValue>
+        <fullName>US Key accounts</fullName>
+        <default>false</default>
+        <label>US Key accounts</label>
+    </customValue>
+    <customValue>
+        <fullName>45 days</fullName>
+        <default>false</default>
+        <label>45 days</label>
+    </customValue>
+    <customValue>
+        <fullName>50 days</fullName>
+        <default>false</default>
+        <label>50 days</label>
+    </customValue>
+    <customValue>
+        <fullName>60 days</fullName>
+        <default>false</default>
+        <label>60 days</label>
+    </customValue>
+    <customValue>
+        <fullName>90 days</fullName>
+        <default>false</default>
+        <label>90 days</label>
+    </customValue>
+    <customValue>
+        <fullName>120 days</fullName>
+        <default>false</default>
+        <label>120 days</label>
+    </customValue>
+    <customValue>
+        <fullName>45 days following the end of the month</fullName>
+        <default>false</default>
+        <label>45 days following the end of the month</label>
+    </customValue>
+    <customValue>
+        <fullName>60 days following the end of the month</fullName>
+        <default>false</default>
+        <label>60 days following the end of the month</label>
+    </customValue>
+    <customValue>
+        <fullName>1st of the month following</fullName>
+        <default>false</default>
+        <label>1st of the month following</label>
+    </customValue>
+    <customValue>
+        <fullName>20th Month following</fullName>
+        <default>false</default>
+        <label>20th Month following</label>
+    </customValue>
+    <customValue>
+        <fullName>30th Month following</fullName>
+        <default>false</default>
+        <label>30th Month following</label>
+    </customValue>
+    <customValue>
+        <fullName>End of the month following</fullName>
+        <default>false</default>
+        <label>End of the month following</label>
+    </customValue>
+    <masterLabel>Payment Terms</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

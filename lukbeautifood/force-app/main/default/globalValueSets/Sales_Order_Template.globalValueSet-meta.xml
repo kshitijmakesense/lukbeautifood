@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Formal Order</fullName>
+        <default>false</default>
+        <label>Formal Order</label>
+    </customValue>
+    <customValue>
+        <fullName>SO CA (USD)</fullName>
+        <default>false</default>
+        <label>SO CA (USD)</label>
+    </customValue>
+    <customValue>
+        <fullName>Classic Order</fullName>
+        <default>false</default>
+        <label>Classic Order</label>
+    </customValue>
+    <customValue>
+        <fullName>SO AUS A Grade</fullName>
+        <default>false</default>
+        <label>SO AUS A Grade</label>
+    </customValue>
+    <customValue>
+        <fullName>SO USA (USD)</fullName>
+        <default>false</default>
+        <label>SO USA (USD)</label>
+    </customValue>
+    <customValue>
+        <fullName>SO MR</fullName>
+        <default>false</default>
+        <label>SO MR</label>
+    </customValue>
+    <customValue>
+        <fullName>SO EXP NEW USD</fullName>
+        <default>false</default>
+        <label>SO EXP NEW USD</label>
+    </customValue>
+    <customValue>
+        <fullName>SO EXP ANY CURRENCY</fullName>
+        <default>false</default>
+        <label>SO EXP ANY CURRENCY</label>
+    </customValue>
+    <customValue>
+        <fullName>luk SO MR TEST</fullName>
+        <default>false</default>
+        <label>luk SO MR TEST</label>
+    </customValue>
+    <customValue>
+        <fullName>SO AUD B2B w PLINK</fullName>
+        <default>false</default>
+        <label>SO AUD B2B w PLINK</label>
+    </customValue>
+    <customValue>
+        <fullName>SO USD B2B w PLINK</fullName>
+        <default>false</default>
+        <label>SO USD B2B w PLINK</label>
+    </customValue>
+    <customValue>
+        <fullName>SO CAD B2B w PLINK</fullName>
+        <default>false</default>
+        <label>SO CAD B2B w PLINK</label>
+    </customValue>
+    <customValue>
+        <fullName>SO NZD B2B w PLINK</fullName>
+        <default>false</default>
+        <label>SO NZD B2B w PLINK</label>
+    </customValue>
+    <masterLabel>Sales Order Template</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

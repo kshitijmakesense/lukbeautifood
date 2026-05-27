@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Agencie +: orders@agencieplus.com.au</fullName>
+        <default>false</default>
+        <label>Agencie +: orders@agencieplus.com.au</label>
+    </customValue>
+    <customValue>
+        <fullName>Cindy: cindy@lukbeautifood.com</fullName>
+        <default>false</default>
+        <label>Cindy: cindy@lukbeautifood.com</label>
+    </customValue>
+    <customValue>
+        <fullName>Customer Service: service@lukbeautifood.com</fullName>
+        <default>false</default>
+        <label>Customer Service: service@lukbeautifood.com</label>
+    </customValue>
+    <customValue>
+        <fullName>Kylie: kylie@lukbeautifood.com</fullName>
+        <default>false</default>
+        <label>Kylie: kylie@lukbeautifood.com</label>
+    </customValue>
+    <customValue>
+        <fullName>ROI/BU: erin@roileaders.com</fullName>
+        <default>false</default>
+        <label>ROI/BU: erin@roileaders.com</label>
+    </customValue>
+    <customValue>
+        <fullName>Rosario: mdryinc20@gmail.com</fullName>
+        <default>false</default>
+        <label>Rosario: mdryinc20@gmail.com</label>
+    </customValue>
+    <masterLabel>Sales Person</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

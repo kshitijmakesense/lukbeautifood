@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>No Tax (0%)</fullName>
+        <default>false</default>
+        <label>No Tax (0%)</label>
+    </customValue>
+    <customValue>
+        <fullName>10% GST On Sales (10%)</fullName>
+        <default>false</default>
+        <label>10% GST On Sales (10%)</label>
+    </customValue>
+    <customValue>
+        <fullName>10% GST On Purchases (10%)</fullName>
+        <default>false</default>
+        <label>10% GST On Purchases (10%)</label>
+    </customValue>
+    <customValue>
+        <fullName>BAS Excluded (0%)</fullName>
+        <default>false</default>
+        <label>BAS Excluded (0%)</label>
+    </customValue>
+    <customValue>
+        <fullName>GST on Capital (10%)</fullName>
+        <default>false</default>
+        <label>GST on Capital (10%)</label>
+    </customValue>
+    <customValue>
+        <fullName>GST Free Capital (0%)</fullName>
+        <default>false</default>
+        <label>GST Free Capital (0%)</label>
+    </customValue>
+    <customValue>
+        <fullName>GST Free Expenses (0%)</fullName>
+        <default>false</default>
+        <label>GST Free Expenses (0%)</label>
+    </customValue>
+    <customValue>
+        <fullName>GST Free Exports (0%)</fullName>
+        <default>false</default>
+        <label>GST Free Exports (0%)</label>
+    </customValue>
+    <customValue>
+        <fullName>GST Free Income (0%)</fullName>
+        <default>false</default>
+        <label>GST Free Income (0%)</label>
+    </customValue>
+    <customValue>
+        <fullName>GST on Expenses (10%)</fullName>
+        <default>false</default>
+        <label>GST on Expenses (10%)</label>
+    </customValue>
+    <customValue>
+        <fullName>Input Taxed (0%)</fullName>
+        <default>false</default>
+        <label>Input Taxed (0%)</label>
+    </customValue>
+    <customValue>
+        <fullName>GST on Income (10%)</fullName>
+        <default>false</default>
+        <label>GST on Income (10%)</label>
+    </customValue>
+    <customValue>
+        <fullName>USA Sales Tax 6% (6%)</fullName>
+        <default>false</default>
+        <label>USA Sales Tax 6% (6%)</label>
+    </customValue>
+    <customValue>
+        <fullName>USA Sales Tax 9.75% (9.75%)</fullName>
+        <default>false</default>
+        <label>USA Sales Tax 9.75% (9.75%)</label>
+    </customValue>
+    <customValue>
+        <fullName>USA Sales Tax 7.25% (7.25%)</fullName>
+        <default>false</default>
+        <label>USA Sales Tax 7.25% (7.25%)</label>
+    </customValue>
+    <customValue>
+        <fullName>USA Sales Tax 7.75% (7.75%)</fullName>
+        <default>false</default>
+        <label>USA Sales Tax 7.75% (7.75%)</label>
+    </customValue>
+    <masterLabel>Tax_Rate</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

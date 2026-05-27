@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>65.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <description>This flow automatically creates scheduled follow-up Tasks for lead owners based on Lead status: Brand Intro, Interest Shown, or Awaiting Sales Decision. Each task is assigned with dynamic owner and subject, scheduled per each status rule.</description>
+    <environments>Default</environments>
+    <interviewLabel>Lead Follow-Up Task Automation {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Lead Follow-Up Task Automation</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>FREE_FORM_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordCreates>
+        <description>Creates a follow-up task for the lead owner 2 days after status is set to Awaiting Sales Decision.</description>
+        <name>Create_Task_Awaiting_Sales_Decision_Follow_Up</name>
+        <label>Create Task – Awaiting Sales Decision Follow-Up</label>
+        <locationX>852</locationX>
+        <locationY>324</locationY>
+        <inputAssignments>
+            <field>OwnerId</field>
+            <value>
+                <elementReference>$Record.OwnerId</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Subject</field>
+            <value>
+                <stringValue>Awaiting Sales Decision</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>WhatId</field>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <object>Task</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordCreates>
+    <recordCreates>
+        <description>Creates a follow-up task for the lead owner 7 days after status is set to &quot;Brand Intro&quot;.</description>
+        <name>Create_Task_Brand_Intro_Follow_Up</name>
+        <label>Create Task - Brand Intro Follow-Up</label>
+        <locationX>324</locationX>
+        <locationY>324</locationY>
+        <inputAssignments>
+            <field>Description</field>
+            <value>
+                <stringValue>&quot;automated follow-up after Brand Intro.&quot;</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>OwnerId</field>
+            <value>
+                <elementReference>$Record.OwnerId</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Priority</field>
+            <value>
+                <stringValue>&quot;Normal&quot;</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Status</field>
+            <value>
+                <stringValue>&quot;Not Started&quot;</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Subject</field>
+            <value>
+                <stringValue>&quot;Brand Intro Follow-Up&quot;</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>WhatId</field>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <object>Task</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordCreates>
+    <recordCreates>
+        <description>Follow up with lead 10 days after setting status to &quot;Interest Shown&quot;.</description>
+        <name>Create_Task_Interest_Shown_Follow_Up</name>
+        <label>Create Task – Interest Shown Follow-Up</label>
+        <locationX>588</locationX>
+        <locationY>324</locationY>
+        <inputAssignments>
+            <field>OwnerId</field>
+            <value>
+                <elementReference>$Record.OwnerId</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Subject</field>
+            <value>
+                <stringValue>“Interest Shown: Sample Delivered Follow-Up&quot;</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>WhatId</field>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <object>Task</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordCreates>
+    <start>
+        <locationX>330</locationX>
+        <locationY>48</locationY>
+        <filterLogic>or</filterLogic>
+        <filters>
+            <field>Status</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Brand Intro</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Status</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Interest Shown</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Status</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Awaiting Sales Decision</stringValue>
+            </value>
+        </filters>
+        <object>Lead</object>
+        <recordTriggerType>Update</recordTriggerType>
+        <scheduledPaths>
+            <name>Brand_Intro</name>
+            <connector>
+                <targetReference>Create_Task_Brand_Intro_Follow_Up</targetReference>
+            </connector>
+            <label>Brand Intro</label>
+            <offsetNumber>7</offsetNumber>
+            <offsetUnit>Days</offsetUnit>
+            <recordField>LastModifiedDate</recordField>
+            <timeSource>RecordField</timeSource>
+        </scheduledPaths>
+        <scheduledPaths>
+            <name>Interest_Shown</name>
+            <connector>
+                <targetReference>Create_Task_Interest_Shown_Follow_Up</targetReference>
+            </connector>
+            <label>Interest Shown</label>
+            <offsetNumber>10</offsetNumber>
+            <offsetUnit>Days</offsetUnit>
+            <recordField>LastModifiedDate</recordField>
+            <timeSource>RecordField</timeSource>
+        </scheduledPaths>
+        <scheduledPaths>
+            <name>Awaiting_Sales_Decision</name>
+            <connector>
+                <targetReference>Create_Task_Awaiting_Sales_Decision_Follow_Up</targetReference>
+            </connector>
+            <label>Awaiting Sales Decision</label>
+            <offsetNumber>2</offsetNumber>
+            <offsetUnit>Days</offsetUnit>
+            <recordField>LastModifiedDate</recordField>
+            <timeSource>RecordField</timeSource>
+        </scheduledPaths>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Draft</status>
+</Flow>

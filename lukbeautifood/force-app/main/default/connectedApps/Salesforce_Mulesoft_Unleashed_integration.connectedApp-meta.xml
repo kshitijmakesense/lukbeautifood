@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ConnectedApp xmlns="http://soap.sforce.com/2006/04/metadata">
+    <contactEmail>deepali.avhad@makesensesoft.com</contactEmail>
+    <label>Salesforce Mulesoft Unleashed integration</label>
+    <oauthConfig>
+        <callbackUrl>https://localhost/callback</callbackUrl>
+        <certificate>MIIDCTCCAfGgAwIBAgIUBKPWb2jjcqCwB8aAexlzDqEgTRkwDQYJKoZIhvcNAQELBQAwFDESMBAGA1UECgwJTXlDb21wYW55MB4XDTI1MTExODA4NTgyMVoXDTMwMTExNzA4NTgyMVowFDESMBAGA1UECgwJTXlDb21wYW55MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAz0RhOLbpcmx4FKeJPKTdnSaX5IsZZBdi+qGF5NIKT6BM4tKNABpMLypLe2/h9W8uYtRi/4FAmeHAEPc+79WG5IIPljZlldV54G9RCo+NKQDrojeUw2HzkCAg6R/+6kdOPMbbehDyN4rqcchrE+bwjB+gTHTqNHoILC4JpcMsiNC+WWloS6xbnJa8VY1FwcO+kKSzGkTCdAOU5H0SVMXTfUGuvkakSzK6hDt/y9Te39+HLntYUEGFZI1mGXG8GSvV16KLxsqipKD8+2GUhyJeX1jF2+wJ31mtFTlJug9KZNCm5FzUzIlvgpBb/vpbawSCgqdUoq4J3du48Fho3XzWZQIDAQABo1MwUTAdBgNVHQ4EFgQUsyUyikPsoRM6Ybu/7s+lBFxHlcEwHwYDVR0jBBgwFoAUsyUyikPsoRM6Ybu/7s+lBFxHlcEwDwYDVR0TAQH/BAUwAwEB/zANBgkqhkiG9w0BAQsFAAOCAQEAesaGnnnenlojmhLdXb1cXZrMlhSDFa5yVFHwACgetVWuhIeokXJe7qf8qXgkfqdSqIVTaQMeursmEJ0ZbJEnZCK2Tn0jzVyrX0vQKj++TuoGNWP91dsN40t2SIsvTC3ooqG0NJcp8WuHNpEHZQxHyGVDqpgJ71LzVN9DZrGrF8rLyksKkfDgCrDIeXnokP5ounMFpVLJ/OA3jlLkil75Pq5AflpMuOrgAMUnuOrcPw14UESxII37LC5kvSO5tRMOXwwWE8sSKtr1eaop4nfFcACi216I7SdOLf4KirIqCRM64uFDqzwkE20wyXRhPN6j9NjF1vNLGVkqLUWt+SfGlw==</certificate>
+        <consumerKey>3MVG9JgJamLaOK52KU.pOoQov2v2i32m1AGKkyQ7I2SPW1kXZjHtta0s3X1KAht10X2naO771HxnSPQx.tesG</consumerKey>
+        <isAdminApproved>true</isAdminApproved>
+        <isClientCredentialEnabled>false</isClientCredentialEnabled>
+        <isCodeCredentialEnabled>false</isCodeCredentialEnabled>
+        <isCodeCredentialPostOnly>false</isCodeCredentialPostOnly>
+        <isConsumerSecretOptional>false</isConsumerSecretOptional>
+        <isIntrospectAllTokens>false</isIntrospectAllTokens>
+        <isNamedUserJwtEnabled>false</isNamedUserJwtEnabled>
+        <isPkceRequired>true</isPkceRequired>
+        <isRefreshTokenRotationEnabled>false</isRefreshTokenRotationEnabled>
+        <isSecretRequiredForRefreshToken>true</isSecretRequiredForRefreshToken>
+        <isSecretRequiredForTokenExchange>false</isSecretRequiredForTokenExchange>
+        <isTokenExchangeEnabled>false</isTokenExchangeEnabled>
+        <scopes>Api</scopes>
+        <scopes>RefreshToken</scopes>
+    </oauthConfig>
+    <oauthPolicy>
+        <ipRelaxation>BYPASS</ipRelaxation>
+        <isTokenExchangeFlowEnabled>false</isTokenExchangeFlowEnabled>
+        <refreshTokenPolicy>infinite</refreshTokenPolicy>
+    </oauthPolicy>
+    <permissionSetName>Mulesoft integration access</permissionSetName>
+    <profileName>Integration User Profile</profileName>
+    <profileName>Mulesoft Integration Profile</profileName>
+    <profileName>System Administrator</profileName>
+    <profileName>Salesforce API Only System Integrations</profileName>
+</ConnectedApp>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>test postmant</fullName>
+        <default>false</default>
+        <label>test postmant - 1.13</label>
+    </customValue>
+    <customValue>
+        <fullName>test postmant - 2</fullName>
+        <default>false</default>
+        <label>test postmant - 234</label>
+    </customValue>
+    <customValue>
+        <fullName>test postmant - 2.1</fullName>
+        <default>false</default>
+        <label>test postmant - 2.1</label>
+    </customValue>
+    <customValue>
+        <fullName>test postmant - 2.13</fullName>
+        <default>false</default>
+        <label>test postmant - 2.13</label>
+    </customValue>
+    <customValue>
+        <fullName>Option 1</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Option 1</label>
+    </customValue>
+    <customValue>
+        <fullName>Option 2</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Option 2</label>
+    </customValue>
+    <masterLabel>Mulesoft</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

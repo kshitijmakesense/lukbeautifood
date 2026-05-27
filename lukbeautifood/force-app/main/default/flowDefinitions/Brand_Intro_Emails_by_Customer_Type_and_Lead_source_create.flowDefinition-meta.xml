@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FlowDefinition xmlns="http://soap.sforce.com/2006/04/metadata">
+    <activeVersionNumber>12</activeVersionNumber>
+    <description>Triggers when a lead meets the required criteria based on Customer Type and Lead Source. Sends the respective brand introduction email or thanking email to the lead according to the defined conditions.(On Newly created Record)</description>
+    <masterLabel>LEAD-Brand Intro Emails by Customer Type and Lead source create</masterLabel>
+</FlowDefinition>
