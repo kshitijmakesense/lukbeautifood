@@ -1,0 +1,73 @@
+<!-- <template>
+    <div class="slds-combobox_container">
+        <div class={comboboxClass} role="combobox" aria-haspopup="listbox" aria-expanded={isDropdownOpen}>
+            INPUT BOX
+            <div class="slds-combobox__form-element slds-input-has-icon slds-input-has-icon_left">
+                <lightning-icon icon-name={iconName} size="x-small" class="slds-input__icon slds-input__icon_left">
+                </lightning-icon>
+
+                <input data-label={label} type="text" class="slds-input slds-combobox__input" placeholder={placeholder} value={searchKey}
+                    aria-controls="lookup-results" oninput={handleInput} />
+            </div>
+
+            DROPDOWN RESULTS
+            <template if:true={recordsList.length}>
+                <div class="slds-dropdown slds-dropdown_length-5 slds-dropdown_fluid" id="lookup-results">
+                    <ul class="slds-listbox slds-listbox_vertical" role="listbox">
+                        <template for:each={recordsList} for:item="rec">
+                            <li key={rec.Id} class="slds-listbox__item" role="presentation" data-id={rec.Id}
+                                data-name={rec.Name} onclick={selectRecord}>
+                                <div
+                                    class="slds-media slds-listbox__option slds-listbox__option_entity slds-media_small">
+                                    <lightning-icon icon-name={iconName} size="small"></lightning-icon>
+                                    <span class="slds-media__body slds-p-left_small">
+                                        {rec.Name}
+                                    </span>
+                                </div>
+                            </li>
+                        </template>
+                    </ul>
+                </div>
+            </template>
+
+        </div>
+    </div>
+</template> -->
+
+<template>
+    <div class="slds-form-element">
+        <label class="slds-form-element__label" for="lookup-input">{label}</label>
+        <div class="slds-combobox_container">
+            <div class={comboboxClass} role="combobox" aria-haspopup="listbox" aria-expanded={isDropdownOpen}>
+                <!-- INPUT BOX -->
+                <div class="slds-combobox__form-element slds-input-has-icon slds-input-has-icon_left">
+                    <lightning-icon icon-name={iconName} size="x-small" class="slds-input__icon slds-input__icon_left">
+                    </lightning-icon>
+
+                    <input id="lookup-input" type="text" class="slds-input slds-combobox__input" placeholder={placeholder} value={searchKey}
+                        aria-controls="lookup-results" oninput={handleInput} />
+                </div>
+
+                <!-- DROPDOWN RESULTS -->
+                <template if:true={recordsList.length}>
+                    <div class="slds-dropdown slds-dropdown_length-5 slds-dropdown_fluid" id="lookup-results">
+                        <ul class="slds-listbox slds-listbox_vertical" role="listbox">
+                            <template for:each={recordsList} for:item="rec">
+                                <li key={rec.Id} class="slds-listbox__item" role="presentation" data-id={rec.Id}
+                                    data-name={rec.Name} onclick={selectRecord}>
+                                    <div
+                                        class="slds-media slds-listbox__option slds-listbox__option_entity slds-media_small">
+                                        <lightning-icon icon-name={iconName} size="small"></lightning-icon>
+                                        <span class="slds-media__body slds-p-left_small">
+                                            {rec.Name}
+                                        </span>
+                                    </div>
+                                </li>
+                            </template>
+                        </ul>
+                    </div>
+                </template>
+            </div>
+        </div>
+    </div>
+</template>

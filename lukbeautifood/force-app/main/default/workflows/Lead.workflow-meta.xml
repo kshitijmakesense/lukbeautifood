@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workflow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <alerts>
+        <fullName>Awaiting_Sales_60_days</fullName>
+        <description>Awaiting Sales 60 days</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Follow_up_for_Awaiting_Sales_Decision</template>
+    </alerts>
+    <alerts>
+        <fullName>Interest_shown_10_day</fullName>
+        <description>Interest shown 10 day</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Follow_up_for_Interest_Shown_Sample_Sent_No_Response</template>
+    </alerts>
+    <alerts>
+        <fullName>Lead_Status_ToOwner</fullName>
+        <ccEmails>umamudkhede310@gmail.com</ccEmails>
+        <description>Lead_Status_ToOwner</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>uma.mudkhede@lukbeautifood.makesensesoft.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Lead_BrandIntro_FollowUp</template>
+    </alerts>
+    <alerts>
+        <fullName>send_7day_mail</fullName>
+        <ccEmails>uma.mudkhede@makesensesoft.com</ccEmails>
+        <description>send 7day mail</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <recipients>
+            <recipient>uma.mudkhede@lukbeautifood.makesensesoft.com</recipient>
+            <type>user</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>EmailTemplatesForLukBeautifood/FollowUp_7Days_No_Response_BranndIntro_1762254583883</template>
+    </alerts>
+    <alerts>
+        <fullName>send_email_to_lead_if_customer_type_is_Gift_Life</fullName>
+        <ccEmails>kylie@lukbeautifood.com</ccEmails>
+        <description>send email to lead if customer type is Gift &amp; Life</description>
+        <protected>false</protected>
+        <recipients>
+            <field>Email</field>
+            <type>email</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>EmailTemplatesForLukBeautifood/Brand_Intro_New_Leads_Gift_Lifestyle_1762244831466</template>
+    </alerts>
+    <alerts>
+        <fullName>send_email_to_lead_if_customer_type_is_Hair_Beauty</fullName>
+        <ccEmails>kylie@lukbeautifood.com</ccEmails>
+        <description>send email to lead if customer type is Hair &amp; Beauty</description>
+        <protected>false</protected>
+        <recipients>
+            <field>Email</field>
+            <type>email</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>EmailTemplatesForLukBeautifood/Brand_Intro_New_Leads_Beauty_Hair_Natural_Stores_1762246270982</template>
+    </alerts>
+    <alerts>
+        <fullName>send_email_to_lead_if_customer_type_is_Health_Wellness</fullName>
+        <ccEmails>kylie@lukbeautifood.com</ccEmails>
+        <description>send email to lead if customer type is Health/Wellness</description>
+        <protected>false</protected>
+        <recipients>
+            <field>Email</field>
+            <type>email</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>EmailTemplatesForLukBeautifood/Brand_Intro_New_Leads_Health_Grocery_Pharmacy_1762245369955</template>
+    </alerts>
+    <alerts>
+        <fullName>send_email_to_lead_if_customer_type_is_SPA</fullName>
+        <ccEmails>kylie@lukbeautifood.com</ccEmails>
+        <description>send email to lead if customer type is SPA</description>
+        <protected>false</protected>
+        <recipients>
+            <field>Email</field>
+            <type>email</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>EmailTemplatesForLukBeautifood/Intro_New_leads_Spa_1762244131904</template>
+    </alerts>
+</Workflow>

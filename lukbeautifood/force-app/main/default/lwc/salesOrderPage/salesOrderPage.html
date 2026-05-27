@@ -1,0 +1,206 @@
+<template>
+    <lightning-card>
+
+        <!-- ===== TOP ACTION BAR ===== -->
+        <div class="action-bar">
+            <div class="left-title">
+                <h2 style="font-size: 1.5rem;">Sample Order</h2>
+            </div>
+
+            <div class="right-buttons">
+                <lightning-button label="Save" variant="neutral" onclick={handleSave}></lightning-button>
+                <lightning-button label="Cancel" variant="destructive-text" onclick={handleCancel}></lightning-button>
+            </div>
+        </div>
+
+        <!-- ===== FORM BODY (3 columns) ===== -->
+        <div class="container">
+
+            <!-- LEFT COLUMN -->
+            <div class="column">
+                <lightning-input label="Customer Code" disabled value={customerCode}></lightning-input>
+                <c-custom-lookup-product data-id="lead-lookup" label="Leads" placeholder="Search Leads" obj-name="Lead"
+                    icon-name="standard:lead" onrecordselect={handleCustomerSelect}>
+                </c-custom-lookup-product>
+
+                <lightning-input label="Customer Reference" data-label="Customer Reference"
+                    onchange={handleFieldChange}></lightning-input>
+                <lightning-input label="Discount (%)" value={discountVal} data-label="Discount (%)"
+                    onchange={handleFieldChange}></lightning-input>
+
+                <lightning-input label="Tax Rate" disabled value={taxRate}></lightning-input>
+
+                <lightning-combobox label="Order Warehouse" options={warehouseOptions} data-label="Order Warehouse"
+                    onchange={handleFieldChange}></lightning-combobox>
+                <lightning-combobox label="Delivery Method" options={deliveryMethodOptions} data-label="Delivery Method"
+                    onchange={handleFieldChange}></lightning-combobox>
+
+                <lightning-textarea label="Delivery Instruction" data-label="Delivery Instruction"
+                    onchange={handleFieldChange}></lightning-textarea>
+            </div>
+
+            <!-- MIDDLE COLUMN -->
+            <div class="column">
+                <lightning-input label="Delivery Contact" value={deliveryContact}></lightning-input>
+
+                <c-custom-lookup-product data-id="delivery-address-lookup" label="Delivery Address"
+                    placeholder="Search Delivery Address" obj-name="Delivery_Address__c" icon-name="standard:home"
+                    value={deliveryAddressId} display-name={deliveryAddressName}
+                    onrecordselect={handleDeliveryAddressSelect}>
+                </c-custom-lookup-product>
+
+                <lightning-input label="Address Line 1" data-label="Address Line 1" onchange={handleFieldChange}>
+                </lightning-input>
+                <lightning-input label="Address Line 2" data-label="Address Line 2" onchange={handleFieldChange}>
+                </lightning-input>
+                <lightning-input label="City" data-label="City" onchange={handleFieldChange}></lightning-input>
+                <lightning-input label="State/Region" data-label="State/Region" onchange={handleFieldChange}>
+                </lightning-input>
+                <lightning-input label="Post Code" data-label="Post Code" onchange={handleFieldChange}>
+                </lightning-input>
+                <lightning-combobox label="Country" options={countryOptions} data-label="Country"
+                    onchange={handleFieldChange}></lightning-combobox>
+            </div>
+
+            <!-- RIGHT COLUMN -->
+            <div class="column">
+                <lightning-combobox label="Order Status" options={orderStatusOptions} data-label="Order Status"
+                    value={orderStatus} onchange={handleFieldChange}></lightning-combobox>
+                <lightning-combobox label="Sales Person" options={salesPersonOptions} data-label="Sales Person"
+                    onchange={handleFieldChange}></lightning-combobox>
+                <lightning-combobox label="Sales Group" options={salesGroupOptions} data-label="Sales Group"
+                    onchange={handleFieldChange}></lightning-combobox>
+
+                <lightning-input type="date" label="Order Date" data-label="Order Date" onchange={handleFieldChange}>
+                </lightning-input>
+                <lightning-input type="date" label="Required Date" data-label="Required Date"
+                    onchange={handleFieldChange}></lightning-input>
+
+                <lightning-combobox label="Sales Order Template" options={templateOptions}
+                    data-label="Sales Order Template" onchange={handleFieldChange}></lightning-combobox>
+                <lightning-combobox label="Packing Slip Template" options={packingOptions}
+                    data-label="Packing Slip Template" onchange={handleFieldChange}></lightning-combobox>
+                <lightning-combobox label="Warehouse Code" options={warehouseCodeOptions} data-label="Warehouse Code"
+                    onchange={handleFieldChange}></lightning-combobox>
+
+                <!-- <lightning-input label="Credit Limit" value="0 / 2,000 Used (AUD)" disabled></lightning-input> -->
+
+                <!-- <lightning-input type="checkbox" label="Ignore Credit Limit"></lightning-input> -->
+            </div>
+
+        </div>
+
+        <!-- ===== TABS SECTION ===== -->
+        <div class="tabs-container">
+
+            <lightning-tabset variant="scoped">
+
+                <!-- ================= ORDER LINES TAB ================= -->
+                <lightning-tab label="Order Lines" value="orderLines">
+                    <!-- CLEAN SINGLE ROW ADD LINE -->
+                    <div class="add-line-row">
+                        <!-- Product Lookup (wider) -->
+                        <div class="lookup-cell">
+                            <c-custom-lookup-product data-id="product-lookup" label="Product"
+                                placeholder="Search Product" obj-name="Product2" icon-name="standard:product"
+                                onrecordselect={handleProductSelect}>
+                            </c-custom-lookup-product>
+                        </div>
+
+                        <!-- Quantity -->
+                        <div class="input-cell">
+                            <lightning-input type="number" label="Qty" value={quantity} onchange={handleQuantityChange}
+                                min="1" step="1">
+                            </lightning-input>
+                        </div>
+
+                        <!-- Price -->
+                        <div class="input-cell">
+                            <lightning-input type="number" label="Price" value={price} onchange={handleLineInputChange}
+                                data-field="price" step="0.01">
+                            </lightning-input>
+                        </div>
+
+                        <!-- Discount % -->
+                        <div class="input-cell">
+                            <lightning-input type="number" label="Disc (%)" value={discount}
+                                onchange={handleLineInputChange} data-field="discount" min="0" max="100">
+                            </lightning-input>
+                        </div>
+
+                        <!-- Availability (readonly) -->
+                        <div class="input-cell">
+                            <lightning-input type="number" label="Avail" value={availability} disabled>
+                            </lightning-input>
+                        </div>
+
+                        <!-- Pack Size -->
+                        <div class="input-cell">
+                            <lightning-input type="number" label="Pack" value={packSize}
+                                onchange={handleLineInputChange} data-field="packSize" disabled>
+                            </lightning-input>
+                        </div>
+
+                        <!-- Sub Total (readonly) -->
+                        <div class="input-cell subtotal-cell">
+                            <lightning-input type="number" label="Sub Total" value={subTotal} disabled>
+                            </lightning-input>
+                        </div>
+
+                        <!-- Comments -->
+                        <div class="input-cell comments-cell">
+                            <lightning-input type="text" label="Comments" value={comments}
+                                onchange={handleLineInputChange} data-field="comments">
+                            </lightning-input>
+                        </div>
+
+                        <!-- Add Button -->
+                        <div class="add-btn-cell">
+                            <lightning-button label="Add" variant="success" onclick={addOrderLine}>
+                            </lightning-button>
+                        </div>
+                    </div>
+
+                    <!-- REPLACED lightning-datatable -->
+                    <c-data-table key-field="id" data={orderLinesData} columns={orderLinesColumns}
+                        onrowaction={handleRowAction}>
+                    </c-data-table>
+                </lightning-tab>
+
+                <!-- ================= ATTACHMENTS TAB ================= -->
+                <lightning-tab label="Attachments" value="attachments">
+                    <div class="upload-section">
+                        <div class="upload-input">
+                            <lightning-file-upload name="fileUploader" multiple class="file-uploader"
+                                onuploadfinished={handleUploadFinished}>
+                            </lightning-file-upload>
+
+                            <template if:true={hasFiles}>
+                                <ul class="slds-m-top_small" style="width: 500px;">
+                                    <template for:each={uploadedFiles} for:item="file">
+                                        <li style="font-size: 14px; display: flex; justify-content: space-between; margin-bottom: 4px;"
+                                            key={file.documentId}>
+                                            📄 {file.name}
+                                            <lightning-button-icon icon-name="utility:delete" alternative-text="Remove"
+                                                class="slds-m-left_x-small" onclick={removeFile}
+                                                data-id={file.documentId}>
+                                            </lightning-button-icon>
+                                        </li>
+
+                                    </template>
+                                </ul>
+                            </template>
+
+                            <p class="upload-limit-text">
+                                Upload file size limit is 20 MB - Supported formats are:
+                                .png .gif .jpg .jpeg .bmp .webp .csv .pdf .doc .xls .xlsx .docx .msg
+                                .dwg .stp .dxf .ppt .pptx.
+                            </p>
+                        </div>
+                    </div>
+                </lightning-tab>
+
+            </lightning-tabset>
+        </div>
+    </lightning-card>
+</template>

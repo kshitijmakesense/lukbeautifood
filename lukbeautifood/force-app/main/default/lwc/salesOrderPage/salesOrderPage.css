@@ -1,0 +1,229 @@
+.action-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1rem;
+    margin-bottom: 1rem;
+}
+
+.right-buttons {
+    display: flex;
+    gap: 0.7rem;
+    align-items: center;
+}
+
+.container {
+    display: flex;
+    gap: 2rem;
+    padding: 1rem;
+}
+
+.column {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+/* --- SAVE button group styling --- */
+
+.save-group {
+    display: flex;
+    align-items: stretch;
+    border-radius: 25px;
+    overflow: hidden;
+    border: 1px solid #1b66f8;
+}
+
+.btn-save {
+    background: #1b66f8;
+    color: white;
+    border: none;
+    padding: 0.40rem 1rem;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+.btn-save-dropdown {
+    background: white;
+    border: none;
+    padding: 0 0.3rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-save-dropdown lightning-icon {
+    --sds-c-icon-color-foreground-default: #1b66f8;
+}
+
+/* remove spacing between the two buttons */
+.btn-save:focus,
+.btn-save-dropdown:focus {
+    outline: none;
+}
+
+.upload-input {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 10px;
+}
+
+.upload-limit-text {
+    font-size: 12px;
+    font-style: italic;
+    text-align: center;
+}
+
+.tab-container {
+    margin-top: 10px;
+}
+
+.summary-container {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 30px;
+    margin: 20px 20px;
+}
+
+.summary-column .summary-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 0;
+}
+
+.summary-item .label {
+    font-size: 0.75rem;
+    color: #5b5b5b;
+    text-transform: uppercase;
+}
+
+.summary-item .value {
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-align: right;
+}
+
+.summary-total {
+    display: flex;
+    justify-content: flex-end;
+    gap: 60px;
+}
+
+.total-block {
+    text-align: right;
+}
+
+.total-label {
+    font-size: 0.75rem;
+    color: #606060;
+    text-transform: uppercase;
+}
+
+.total-value {
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.comments-section {
+    width: 500px;
+}
+
+.footer-action-bar .right-buttons {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 0 1rem;
+    margin-top: 1rem;
+}
+
+.dropdown-wrapper {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+}
+
+.dropdown-main-btn {
+    background: #f3f3f3;
+    border: 1px solid #5c5c5c;
+    padding: 6px 12px;
+    border-radius: 4px 0 0 4px;
+    font-size: 0.8rem;
+    cursor: pointer;
+    color: rgb(2 80 217);
+    font-weight: 600;
+
+}
+
+.dropdown-arrow-btn {
+    background: #e8e8e8;
+    border: 1px solid #909090;
+    padding: 5px 8px;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+}
+
+.dropdown-arrow-btn lightning-icon {
+    margin-top: 2px;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 38px;
+    left: 0;
+    width: 160px;
+    background: white;
+    border: 1px solid #d0d0d0;
+    border-radius: 4px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    z-index: 10;
+}
+
+.dropdown-item {
+    padding: 8px 12px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.dropdown-item:hover {
+    background: #f3f3f3;
+}
+
+.add-line-row {
+    display: flex;
+    align-items: end;
+    gap: 12px;
+    padding: 8px;
+    background: #f8f8f8;
+    border-radius: 8px;
+    /* margin: 16px 0; */
+    flex-wrap: wrap;
+    /* Allows wrapping on small screens */
+}
+
+.lookup-cell {
+    flex: 3;
+    min-width: 280px;
+}
+
+.input-cell {
+    flex: 1;
+    min-width: 100px;
+}
+
+.subtotal-cell {
+    flex: 1.2;
+    font-weight: bold;
+}
+
+.comments-cell {
+    flex: 2;
+    min-width: 180px;
+}
+
+.add-btn-cell {
+    margin-top: 20px;
+}

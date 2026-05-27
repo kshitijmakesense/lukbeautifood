@@ -1,0 +1,190 @@
+<template>
+    <lightning-card>
+
+        <!-- ===== TOP ACTION BAR ===== -->
+        <div class="action-bar">
+            <div class="left-title">
+                <h2 style="font-size: 1.5rem;">Order Form</h2>
+            </div>
+
+            <div class="right-buttons">
+                <lightning-button label="Cancel" variant="destructive-text"></lightning-button>
+                <lightning-button label="Delete" variant="destructive"></lightning-button>
+
+                <!-- SAVE button -->
+                <div class="save-group">
+                    <lightning-button label="Save" variant="brand" onclick={handleSave}></lightning-button>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== FORM BODY (3 columns) ===== -->
+        <div class="container">
+
+            <!-- LEFT COLUMN -->
+            <div class="column">
+                <lightning-input label="Customer Code"
+                                 value={customerCode}
+                                 onchange={handleCustomerCodeChange}>
+                </lightning-input>
+
+                <lightning-input label="Customer Name"
+                                 value={customerName}
+                                 onchange={handleCustomerNameChange}>
+                </lightning-input>
+
+                <lightning-input label="Customer Reference"></lightning-input>
+
+                <lightning-input label="Discount (%)"
+                                 value={discount}
+                                 onchange={handleDiscountChange}>
+                </lightning-input>
+
+                <lightning-combobox 
+                    name="TaxRate"
+                    label="Tax Rate"
+                    value={taxRateValue}
+                    options={taxOptions}
+                    onchange={handleTaxRateChange}>
+                </lightning-combobox>
+
+                <lightning-combobox label="Order Warehouse"
+                                    value={orderWarehouse}
+                                    options={warehouseOptions}
+                                    onchange={handleWarehouseChange}>
+                </lightning-combobox>
+
+                <lightning-combobox label="Delivery Method"
+                                    value={deliveryMethod}
+                                    options={deliveryMethodOptions}
+                                    onchange={handleDeliveryMethodChange}>
+                </lightning-combobox>
+
+                <lightning-textarea label="Delivery Instruction"></lightning-textarea>
+            </div>
+
+            <!-- MIDDLE COLUMN -->
+            <div class="column">
+                <lightning-combobox label="Delivery Contact"
+                                    value={deliveryContactId}
+                                    options={contactOptions}
+                                    onchange={handleDeliveryContactChange}>
+                </lightning-combobox>
+
+                <lightning-combobox label="Delivery Address"
+                                    options={addressOptions}
+                                    value="">
+                </lightning-combobox>
+
+                <lightning-input label="Address Line 1"
+                                 value={addressLine1}
+                                 onchange={handleAddressLine1Change}>
+                </lightning-input>
+
+                <lightning-input label="Address Line 2"
+                                 value={addressLine2}
+                                 onchange={handleAddressLine2Change}>
+                </lightning-input>
+
+                <lightning-input label="Suburb"
+                                 value={suburb}
+                                 onchange={handleSuburbChange}>
+                </lightning-input>
+
+                <lightning-input label="City"
+                                 value={city}
+                                 onchange={handleCityChange}>
+                </lightning-input>
+
+                <lightning-input label="State/Region"
+                                 value={state}
+                                 onchange={handleStateChange}>
+                </lightning-input>
+
+                <lightning-input label="Post Code"
+                                 value={postCode}
+                                 onchange={handlePostCodeChange}>
+                </lightning-input>
+
+                <lightning-combobox label="Country"
+                                    value={country}
+                                    options={countryOptions}
+                                    onchange={handleCountryChange}>
+                </lightning-combobox>
+            </div>
+
+            <!-- RIGHT COLUMN -->
+            <div class="column">
+                <lightning-combobox label="Sales Person"
+                                    value={salesPerson}
+                                    options={salesPersonOptions}
+                                    onchange={handleSalesPersonChange}>
+                </lightning-combobox>
+
+                <lightning-combobox label="Sales Group"
+                                    value={salesGroup}
+                                    options={salesGroupOptions}
+                                    onchange={handleSalesGroupChange}>
+                </lightning-combobox>
+
+                <lightning-input type="date" label="Order Date"></lightning-input>
+                <lightning-input type="date" label="Required Date"></lightning-input>
+
+                <lightning-combobox label="Sales Order Template" options={templateOptions}></lightning-combobox>
+                <lightning-combobox label="Packing Slip Template" options={packingOptions}></lightning-combobox>
+
+                <lightning-input label="Credit Limit" value="0 / 2,000 Used (AUD)" disabled></lightning-input>
+
+                <lightning-input type="checkbox" label="Ignore Credit Limit"></lightning-input>
+            </div>
+
+        </div>
+
+        <!-- ===== TABS SECTION ===== -->
+        <div class="tabs-container">
+            <lightning-tabset variant="scoped">
+                <lightning-tab label="Order Lines" value="orderLines">
+                    <div class="add-line">
+                        <lightning-input type="text" label="Product"></lightning-input>
+                        <lightning-input type="number" label="Quantity"></lightning-input>
+                        <lightning-input type="number" label="Price"></lightning-input>
+                        <lightning-input type="number" label="Discount (%)"></lightning-input>
+                        <lightning-input type="number" label="Availability"></lightning-input>
+                        <lightning-input type="number" label="Pack Size"></lightning-input>
+                        <lightning-input type="number" label="Sub Total"></lightning-input>
+
+                        <lightning-input type="text" label="Comments"></lightning-input>
+
+                        <lightning-button label="Add" variant="success"></lightning-button>
+                    </div>
+
+                    <c-data-table key-field="id" data={orderLinesData} columns={orderLinesColumns}>
+                    </c-data-table>
+                </lightning-tab>
+
+                <lightning-tab label="Attachments" value="attachments">
+                    <div class="upload-section">
+                        <div class="upload-input">
+                            <lightning-file-upload label="Attach Files"
+                                                   name="fileUploader"
+                                                   class="file-uploader"
+                                                   accept=".pdf,.png,.jpg,.jpeg,.csv,.xlsx"
+                                                   record-id={recordId}
+                                                   multiple>
+                            </lightning-file-upload>
+
+                            <p class="upload-limit-text">
+                                Upload file size limit is 20 MB - Supported formats are:
+                                .png .gif .jpg .jpeg .bmp .webp .csv .pdf .doc .xls .xlsx .docx .msg
+                                .dwg .stp .dxf .ppt .pptx.
+                                <br/>Note: webp images not supported in Doc Designer.
+                            </p>
+                        </div>
+                    </div>
+                </lightning-tab>
+            </lightning-tabset>
+        </div>
+       
+
+    </lightning-card>
+</template>

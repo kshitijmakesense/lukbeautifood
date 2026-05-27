@@ -1,0 +1,9 @@
+<template>
+    <div class="slds-m-top_medium slds-m-bottom_medium">
+        <lightning-datatable key-field={keyField} data={data} columns={columns}
+            hide-checkbox-column={hideCheckboxColumn} show-row-number-column={showRowNumber} sorted-by={sortedBy}
+            sorted-direction={sortedDirection} onsort={handleSort} onrowaction={handleRowAction} onsave={handleSave}
+            draft-values={draftValues} enable-infinite-loading={enableInfiniteLoading}>
+        </lightning-datatable>
+    </div>
+</template>

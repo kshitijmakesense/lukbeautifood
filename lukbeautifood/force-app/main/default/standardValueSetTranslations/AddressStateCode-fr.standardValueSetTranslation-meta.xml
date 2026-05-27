@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StandardValueSetTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <valueTranslation>
+        <masterLabel>Alabama</masterLabel>
+        <translation>Alabama</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Alaska</masterLabel>
+        <translation>Alaska</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Alberta</masterLabel>
+        <translation>Alberta</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Arizona</masterLabel>
+        <translation>Arizona</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Arkansas</masterLabel>
+        <translation>Arkansas</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Australian Capital Territory</masterLabel>
+        <translation>Territoire de la capitale australienne</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>British Columbia</masterLabel>
+        <translation>Colombie-Britannique</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>California</masterLabel>
+        <translation>Californie</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Colorado</masterLabel>
+        <translation>Colorado</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Connecticut</masterLabel>
+        <translation>Connecticut</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Delaware</masterLabel>
+        <translation>Delaware</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>District of Columbia</masterLabel>
+        <translation>District de Columbia</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Florida</masterLabel>
+        <translation>Floride</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Georgia</masterLabel>
+        <translation>Géorgie</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Hawaii</masterLabel>
+        <translation>Hawaï</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Idaho</masterLabel>
+        <translation>Idaho</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Illinois</masterLabel>
+        <translation>Illinois</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Indiana</masterLabel>
+        <translation>Indiana</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Iowa</masterLabel>
+        <translation>Iowa</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Kansas</masterLabel>
+        <translation>Kansas</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Kentucky</masterLabel>
+        <translation>Kentucky</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Louisiana</masterLabel>
+        <translation>Louisiane</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Maine</masterLabel>
+        <translation>Maine</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Manitoba</masterLabel>
+        <translation>Manitoba</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Maryland</masterLabel>
+        <translation>Maryland</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Massachusetts</masterLabel>
+        <translation>Massachusetts</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Michigan</masterLabel>
+        <translation>Michigan</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Minnesota</masterLabel>
+        <translation>Minnesota</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Mississippi</masterLabel>
+        <translation>Mississippi</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Missouri</masterLabel>
+        <translation>Missouri</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Montana</masterLabel>
+        <translation>Montana</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Nebraska</masterLabel>
+        <translation>Nebraska</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Nevada</masterLabel>
+        <translation>Nevada</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>New Brunswick</masterLabel>
+        <translation>Nouveau-Brunswick</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>New Hampshire</masterLabel>
+        <translation>New Hampshire</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>New Jersey</masterLabel>
+        <translation>New Jersey</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>New Mexico</masterLabel>
+        <translation>Nouveau Mexique</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>New South Wales</masterLabel>
+        <translation>Nouvelle-Galles du Sud</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>New York</masterLabel>
+        <translation>New York</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Newfoundland and Labrador</masterLabel>
+        <translation>Terre-Neuve-et-Labrador</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>North Carolina</masterLabel>
+        <translation>Caroline du Nord</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>North Dakota</masterLabel>
+        <translation>Dakota du Nord</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Northern Territory</masterLabel>
+        <translation>Territoire nord</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Northwest Territories</masterLabel>
+        <translation>Territoires du Nord-Ouest</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Nova Scotia</masterLabel>
+        <translation>Nouvelle-Écosse</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Nunavut</masterLabel>
+        <translation>Nunavut</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Ohio</masterLabel>
+        <translation>Ohio</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Oklahoma</masterLabel>
+        <translation>Oklahoma</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Ontario</masterLabel>
+        <translation>Ontario</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Oregon</masterLabel>
+        <translation>Oregon</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Pennsylvania</masterLabel>
+        <translation>Pennsylvanie</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Prince Edward Island</masterLabel>
+        <translation>Île-du-Prince-Édouard</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Quebec</masterLabel>
+        <translation>Québec</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Queensland</masterLabel>
+        <translation>Queensland</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Rhode Island</masterLabel>
+        <translation>Rhode Island</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Saskatchewan</masterLabel>
+        <translation>Saskatchewan</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>South Australia</masterLabel>
+        <translation>Sud de l&apos;Australie</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>South Carolina</masterLabel>
+        <translation>Caroline du Sud</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>South Dakota</masterLabel>
+        <translation>Dakota du Sud</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Tasmania</masterLabel>
+        <translation>Tasmanie</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Tennessee</masterLabel>
+        <translation>Tennessee</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Texas</masterLabel>
+        <translation>Texas</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Utah</masterLabel>
+        <translation>Utah</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Vermont</masterLabel>
+        <translation>Vermont</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Victoria</masterLabel>
+        <translation>Victoria</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Virginia</masterLabel>
+        <translation>Virginie</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Washington</masterLabel>
+        <translation>Washington</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>West Virginia</masterLabel>
+        <translation>Virginie de l&apos;Ouest</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Western Australia</masterLabel>
+        <translation>Ouest de l&apos;Australie</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Wisconsin</masterLabel>
+        <translation>Wisconsin</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Wyoming</masterLabel>
+        <translation>Wyoming</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Yukon Territories</masterLabel>
+        <translation>Yukon, Territoire</translation>
+    </valueTranslation>
+</StandardValueSetTranslation>
